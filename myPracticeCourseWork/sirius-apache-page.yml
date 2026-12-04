@@ -7,4 +7,4 @@
       ansible.builtin.copy:
         dest: /var/www/html/sirius.html
         mode: '0644'
-        content: "<h1>Sirius branch deployment - Version 1</h1>"
+        content: "<h1>Sirius branch deployment - Version 2</h1>"
