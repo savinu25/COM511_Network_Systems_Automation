@@ -1,0 +1,10 @@
+---
+- name: Publish the Sirius lab page
+  hosts: ubuntusd1
+  become: true
+  tasks:
+    - name: Update the page
+      ansible.builtin.copy:
+        dest: /var/www/html/sirius.html
+        mode: '0644'
+        content: "<h1>Sirius branch deployment - Version 1</h1>"
