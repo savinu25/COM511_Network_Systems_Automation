@@ -6,11 +6,11 @@
 |      |      |
 |:---- |:---- |
 | Course and Year | COM511 Network Systems Automation 2026 | 
-| Student Name | |
-| Student Number | |
-| Student Email | |
-| Github Account Username | |
-| Github Submission Repository URL | |
+| Student Name |Savinu Kulan Karunamuni |
+| Student Number |103088154 |
+| Student Email |0karus54@solent.ac.uk |
+| Github Account Username |savinu25 |
+| Github Submission Repository URL |https://github.com/savinu25/COM511_Network_Systems_Automation |
 
 ## Introduction
 
